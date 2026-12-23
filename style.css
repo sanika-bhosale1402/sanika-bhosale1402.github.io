@@ -115,3 +115,16 @@ footer {
         font-size: 32px;
     }
 }
+.resume-btn {
+    display: inline-block;
+    background: #542d82;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.resume-btn:hover {
+    background: #241b35;
+}
